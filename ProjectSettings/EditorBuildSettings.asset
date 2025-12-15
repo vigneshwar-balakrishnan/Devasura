@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: e3fcbb9e09548024ab961c8b7e3555aa
+  - enabled: 1
+    path: Assets/Scenes/CharacterSelect.unity
+    guid: a72e8d8a4d807924d88ef6e3d86136f9
+  - enabled: 1
+    path: Assets/Scenes/FightScene.unity
+    guid: 00bb2e6264c09d545aac666878c86ac8
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

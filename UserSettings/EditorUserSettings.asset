@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 0150570352535108585a5a24492706444e154e2b797024617e7d4a67e1b93661
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 5004030707570c5e0c0d0a7041265c4440161d737f7f27652b7b4b30b5b4646a
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5b090d5e550c0a0e5c5e5b26157b0d441216197f2d2d7f6674711e35b0b26168
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 020606035d51515a590a5472477a0d44124f402f2a7e236329714b62b1b63261
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 060252050757505e5d57597648730d441715417c7d2b7e327a2c4e66b7b53539
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5301560457505f095b5a0f7249270a44431619297a7e70687a711e6bb4e13760
+      flags: 0
+    lightmappingBakingProfile:
+      value: 51
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 5
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
+  m_CompressAssetsOnImport: 1
